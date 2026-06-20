@@ -1,0 +1,12 @@
+# Large database file (use assets/admission_clean.db.gz instead)
+admission_clean.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
